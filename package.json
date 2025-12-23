@@ -7,13 +7,13 @@
   "packageManager": "yarn@1.22.22",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"node scripts/themeGenerator.js --watch\" \"yarn generate-json && astro dev\"",
-    "build": "node scripts/themeGenerator.js && yarn generate-json && astro build",
+    "dev": "concurrently \"node scripts/themeGenerator.js --watch\" \"npm run generate-json && astro dev\"",
+    "build": "node scripts/themeGenerator.js && npm run generate-json && astro build",
     "preview": "astro preview",
     "check": "astro check",
     "format": "prettier -w ./src",
     "generate-json": "node scripts/jsonGenerator.js",
-    "remove-darkmode": "node scripts/removeDarkmode.js && yarn format"
+    "remove-darkmode": "node scripts/removeDarkmode.js && npm run format"
   },
   "dependencies": {
     "@astrojs/check": "0.9.6",
@@ -21,7 +21,10 @@
     "@astrojs/react": "4.4.2",
     "@astrojs/sitemap": "3.6.0",
     "@digi4care/astro-google-tagmanager": "^1.6.0",
+    "@google/generative-ai": "^0.24.1",
     "@justinribeiro/lite-youtube": "^1.9.0",
+    "@sanity/client": "^7.13.2",
+    "@sanity/image-url": "^2.0.2",
     "astro": "5.16.5",
     "astro-auto-import": "^0.4.5",
     "astro-font": "^1.1.0",
